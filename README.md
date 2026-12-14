@@ -1,17 +1,28 @@
-# FC Porto × Estrela da Amadora — análise tática de um golo
+# FC Porto × Estrela da Amadora | Análise tática de um golo
 
-**Autor:** Juvenal de Jesus | Doutorando em Engenharia Civil (FEUP) e estudante de Inteligência Artificial (UEMA).
+**Juvenal de Jesus** · Doutorando em Engenharia Civil na FEUP, com foco em IA aplicada, e estudante de Inteligência Artificial na UEMA.
 
-Estudo independente e experimental de um golo sofrido pelo FC Porto em 13 de dezembro de 2026. Não é um trabalho oficial do clube.
+Estudo independente de um golo sofrido pelo FC Porto em 13 de dezembro de 2026. Não é um trabalho oficial do clube.
 
-## Material disponível neste repositório
+## O que observar no lance
 
-- [Dados de rastreamento](07_Dados_Rastreamento.csv): coordenadas estimadas, obtidas por anotação manual e homografia estimada, com trajetória da bola inferida em alguns pontos. Os dados não constituem tracking oficial nem medições validadas.
+Após um livre longo, a segunda bola volta à área. Quando Alisson recebe, Martim Fernandes tem de reagir a dois adversários e Jansson encontra espaço para finalizar. A hipótese a testar é dividir mais cedo as referências: o médio próximo encurta sobre Alisson e o lateral mantém a posição entre Jansson e a baliza. Os cenários abaixo ilustram decisões alternativas, não demonstram que o golo seria evitado.
 
-## Material complementar do estudo
+## Materiais
 
-Relatórios executivo e técnico, reconstrução 2D, vídeo de análise tática, cenários alternativos, painel interativo, análise individual e exercícios de treino. A publicação integral desses materiais no repositório encontra-se pendente.
+| Ficheiro | Conteúdo |
+| --- | --- |
+| [Reconstrução 2D](04_Reconstrucao_2D.mp4) | Reconstituição esquemática do lance a partir de posições estimadas |
+| [Cenários alternativos](05_Cenarios_Alternativos.mp4) | Comparação visual com duas alternativas defensivas |
+| [Dados de rastreamento](07_Dados_Rastreamento.csv) | Coordenadas aproximadas e indicação do método |
+| [Análise individual](08_Analise_Individual.xlsx) | Ficha que organiza as observações do lance |
+| [Exercícios de treino](10_Exercicios_Treinamento.pdf) | Propostas para treinar a defesa da segunda bola |
+| [Código-fonte](11_Codigo_Fonte/) | Scripts e dados da análise; a reprodução integral depende de uma cópia autorizada do vídeo de origem |
 
-## Objetivos futuros
+**Limites:** as posições foram anotadas manualmente e projetadas por homografia estimada. A trajetória da bola foi inferida em alguns pontos. Os resultados não são tracking oficial nem medições validadas e não permitem atribuir a responsabilidade pelo golo a um jogador.
 
-Análise de sequências completas, padrões defensivos e ofensivos, bolas paradas, pressão, superioridade numérica, preparação de adversários e scouting orientado por dados. Resultados exploratórios sujeitos a validação por profissionais de futebol.
+As imagens de transmissão e os materiais que as incorporam não fazem parte deste repositório. [Ver o resumo oficial do jogo](https://fcporto.vsports.pt/vod/135183/m/0/vsports/aa29984d9d3e8d57cb5e29728616c7c8).
+
+## Próximo passo
+
+Aplicar o método a sequências completas para analisar bolas paradas, recorrências defensivas, pressão e superioridades numéricas, e apoiar a preparação de adversários. A médio prazo, explorar scouting orientado por dados, com validação das conclusões por profissionais de futebol.

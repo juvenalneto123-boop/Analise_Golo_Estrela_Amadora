@@ -1,0 +1,21 @@
+from playwright.sync_api import sync_playwright
+from pathlib import Path
+with sync_playwright() as w:
+ b=w.chromium.launch(executable_path='/tmp/chromium',args=['--no-sandbox'])
+ p=b.new_page()
+ p.on('pageerror',lambda e: print('error',e))
+ p.goto(Path('out/06_Painel_Interativo.html').resolve().as_uri())
+ p.wait_for_timeout(500)
+ print(p.evaluate('[film.duration,film.error?.message,slider.max,notes.textContent]'))
+ p.click('#marks button:nth-child(5)')
+ p.select_option('#scene','E')
+ p.wait_for_timeout(300)
+ print(p.evaluate('[F(),metric.textContent,points(F(),true)]'))
+ p.evaluate('toggles.forEach(t=>t.checked=true);render(true);step(1)')
+ p.wait_for_timeout(300)
+ print(p.evaluate('F()'))
+ p.evaluate("toggles.forEach(t=>t.checked=false);render(true)")
+ p.locator("#right").scroll_into_view_if_needed()
+ x,y=p.evaluate("()=>{let z=right.getBoundingClientRect(),[x,y]=xy(points(F(),true).P1);return [z.left+x*z.width/800,z.top+y*z.height/800]}")
+ p.mouse.move(x,y);p.mouse.down();p.mouse.move(x-40,y);p.mouse.up();print(p.evaluate("edits"));p.click("#reset");print(p.evaluate("edits"));p.evaluate("film.play()");p.wait_for_timeout(450);print(p.evaluate("F()"))
+ b.close()

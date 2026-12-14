@@ -1,4 +1,4 @@
-quadro;segundos;T_rel_s;id;u_960;v_540;x_m_linha_baliza;y_m_centro;metodo
+﻿quadro;segundos;T_rel_s;id;u_960;v_540;x_m_linha_baliza;y_m_centro;metodo
 0;0.0;-6.84;G;800;210;4.99;0.29;manual + homografia estimada
 0;0.0;-6.84;P1;787;334;17.48;19.91;manual + homografia estimada
 0;0.0;-6.84;P2;750;294;16.1;14.12;manual + homografia estimada

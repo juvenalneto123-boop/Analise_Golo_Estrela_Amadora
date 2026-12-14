@@ -12,16 +12,21 @@ Após um livre longo, a segunda bola volta à área. Quando Alisson recebe, Mart
 
 | Ficheiro | Conteúdo |
 | --- | --- |
+| [Relatório executivo](01_Relatorio_Executivo.pdf) | Síntese para a equipa técnica |
+| [Relatório técnico](02_Relatorio_Tecnico.pdf) | Método, medições e limitações |
+| [Análise tática](03_Analise_Tatica.mp4) | Vídeo anotado do lance |
 | [Reconstrução 2D](04_Reconstrucao_2D.mp4) | Reconstituição esquemática do lance a partir de posições estimadas |
-| [Cenários alternativos](05_Cenarios_Alternativos.mp4) | Comparação visual com duas alternativas defensivas |
+| [Cenários alternativos](05_Cenarios_Alternativos.mp4) | Comparação visual dos cenários defensivos |
+| [Painel interativo](06_Painel_Interativo.html) | Descarregue o ficheiro e abra-o no navegador para explorar o lance |
 | [Dados de rastreamento](07_Dados_Rastreamento.csv) | Coordenadas aproximadas e indicação do método |
 | [Análise individual](08_Analise_Individual.xlsx) | Ficha que organiza as observações do lance |
+| [Imagens anotadas](09_Imagens/) | 13 momentos do lance |
 | [Exercícios de treino](10_Exercicios_Treinamento.pdf) | Propostas para treinar a defesa da segunda bola |
-| [Código-fonte](11_Codigo_Fonte/) | Scripts e dados da análise; a reprodução integral depende de uma cópia autorizada do vídeo de origem |
+| [Código-fonte](11_Codigo_Fonte/) | Scripts, dados e [vídeo de origem](11_Codigo_Fonte/upload/) |
 
 **Limites:** as posições foram anotadas manualmente e projetadas por homografia estimada. A trajetória da bola foi inferida em alguns pontos. Os resultados não são tracking oficial nem medições validadas e não permitem atribuir a responsabilidade pelo golo a um jogador.
 
-As imagens de transmissão e os materiais que as incorporam não fazem parte deste repositório. [Ver o resumo oficial do jogo](https://fcporto.vsports.pt/vod/135183/m/0/vsports/aa29984d9d3e8d57cb5e29728616c7c8).
+As imagens de transmissão pertencem aos respetivos titulares. [Ver o resumo oficial do jogo](https://fcporto.vsports.pt/vod/135183/m/0/vsports/aa29984d9d3e8d57cb5e29728616c7c8).
 
 ## Próximo passo
 

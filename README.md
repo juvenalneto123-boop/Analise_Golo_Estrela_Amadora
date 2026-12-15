@@ -22,7 +22,7 @@ Após um livre longo, a segunda bola volta à área. Quando Alisson recebe, Mart
 | [Análise individual](08_Analise_Individual.xlsx) | Ficha que organiza as observações do lance |
 | [Imagens anotadas](09_Imagens/) | 13 momentos do lance |
 | [Exercícios de treino](10_Exercicios_Treinamento.pdf) | Propostas para treinar a defesa da segunda bola |
-| [Código-fonte](11_Codigo_Fonte/) | Scripts, dados e [vídeo de origem](11_Codigo_Fonte/upload/) |
+| [Código-fonte](11_Codigo_Fonte/) | Scripts e dados; a reprodução integral exige uma cópia autorizada do vídeo de origem |
 
 **Limites:** as posições foram anotadas manualmente e projetadas por homografia estimada. A trajetória da bola foi inferida em alguns pontos. Os resultados não são tracking oficial nem medições validadas e não permitem atribuir a responsabilidade pelo golo a um jogador.
 
